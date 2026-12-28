@@ -1,17 +1,17 @@
 {
   "resumen": {
-    "totalGeneral": 2838742.97,
-    "totalPagadoFlor": 1044073.5999999999,
+    "totalGeneral": 2898164.97,
+    "totalPagadoFlor": 1103495.5999999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -334840.38500000024,
+    "saldoNetoFlor": -305129.38500000024,
     "porCategoria": {
-      "Comida": 2524227.08,
+      "Comida": 2583649.08,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
       "Delivery": 443166,
-      "Supermercado": 1271724.38,
+      "Supermercado": 1331146.38,
       "Panificados (Olive)": 77390,
       "Verdulera": 149830,
       "Panadera": 20100,
@@ -274,7 +274,7 @@
         "conMonto": false
       },
       "Mortadela Bocatti Con Pistacchio Feteado 70 g": {
-        "cantidad": 4,
+        "cantidad": 7,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -503,6 +503,54 @@
       },
       "Helado 1 kg (Limón, Limón, Limón, Pistacho)": {
         "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Premezcla Para Pizza Pureza Gourmet 550 g": {
+        "cantidad": 3,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Pure Arcor De Tomate Tetrabrik 520 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Puré De Tomates Bulnez 520 G.": {
+        "cantidad": 3,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Pan Dulce Carrefour Con Chips De Chocolate 500 G.": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Cerveza Quilmes Bajo Cero 473 ml": {
+        "cantidad": 4,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Yogur La Serenísima Con Probióticos Entero Reducido En Lactosa 190 g": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Mozzarella Bocconcino Arrivata 150 g": {
+        "cantidad": 3,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Premezcla Pizza Y Pan Pureza Gourmet Sin Gluten 500 g": {
+        "cantidad": 4,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -831,12 +879,6 @@
         "conCantidad": true,
         "conMonto": false
       },
-      "Cerveza Quilmes Bajo Cero 473 ml": {
-        "cantidad": 2,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
       "Papas Congeladas Carrefour Classic Bastón Tradicionales 700 g": {
         "cantidad": 5,
         "monto": 0,
@@ -1012,12 +1054,6 @@
         "conMonto": false
       },
       "Pochoclos Maxi Fiesta Dulces Clasicos 280 g": {
-        "cantidad": 2,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Premezcla Pizza Y Pan Pureza Gourmet Sin Gluten 500 g": {
         "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
@@ -1413,7 +1449,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 643320.41
+        "total": 702742.41
       }
     ],
     "gastos": [
@@ -2078,6 +2114,60 @@
         "pctFlor": 50,
         "montoFlor": 14555,
         "montoPablo": 14555
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-08",
+        "hora": "1899-12-31T00:35:48.000Z",
+        "quienPago": "Flor",
+        "monto": 59422,
+        "categoria": "Comida",
+        "subcategoria": "Supermercado",
+        "items": [
+          {
+            "producto": "Premezcla Para Pizza Pureza Gourmet 550 g",
+            "cantidad": 3
+          },
+          {
+            "producto": "Pure Arcor De Tomate Tetrabrik 520 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Puré De Tomates Bulnez 520 G.",
+            "cantidad": 3
+          },
+          {
+            "producto": "Pan Dulce Carrefour Con Chips De Chocolate 500 G.",
+            "cantidad": 1
+          },
+          {
+            "producto": "Mortadela Bocatti Con Pistacchio Feteado 70 g",
+            "cantidad": 3
+          },
+          {
+            "producto": "Cerveza Quilmes Bajo Cero 473 ml",
+            "cantidad": 2
+          },
+          {
+            "producto": "Yogur La Serenísima Con Probióticos Entero Reducido En Lactosa 190 g",
+            "cantidad": 2
+          },
+          {
+            "producto": "Mozzarella Bocconcino Arrivata 150 g",
+            "cantidad": 3
+          },
+          {
+            "producto": "Premezcla Pizza Y Pan Pureza Gourmet Sin Gluten 500 g",
+            "cantidad": 2
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Carrefour - Hiper Mendoza (29)",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 29711,
+        "montoPablo": 29711
       },
       {
         "mes": "2026-10",
@@ -4057,5 +4147,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:43:05.326Z"
+  "generadoEl": "2026-12-28T22:45:52.469Z"
 }
