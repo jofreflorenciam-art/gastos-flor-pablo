@@ -1,16 +1,16 @@
 {
   "resumen": {
-    "totalGeneral": 2765922.97,
-    "totalPagadoFlor": 971253.5999999999,
+    "totalGeneral": 2809632.97,
+    "totalPagadoFlor": 1014963.5999999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -371250.38500000024,
+    "saldoNetoFlor": -349395.38500000024,
     "porCategoria": {
-      "Comida": 2451407.08,
+      "Comida": 2495117.08,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
-      "Delivery": 370346,
+      "Delivery": 414056,
       "Supermercado": 1271724.38,
       "Panificados (Olive)": 77390,
       "Verdulera": 149830,
@@ -485,6 +485,18 @@
       },
       "Cerveza Michelob Ultra Sin Gluten 473 ml": {
         "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Caja palito bombón x20": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Caja palito agua x20 unidades": {
+        "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -1395,7 +1407,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 570500.41
+        "total": 614210.41
       }
     ],
     "gastos": [
@@ -2012,6 +2024,32 @@
         "pctFlor": 50,
         "montoFlor": 20264.55,
         "montoPablo": 20264.55
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-15",
+        "hora": "",
+        "quienPago": "Flor",
+        "monto": 43710,
+        "categoria": "Comida",
+        "subcategoria": "Delivery",
+        "items": [
+          {
+            "producto": "Caja palito bombón x20",
+            "cantidad": 1
+          },
+          {
+            "producto": "Caja palito agua x20 unidades",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Heladera Lomoro Central",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 21855,
+        "montoPablo": 21855
       },
       {
         "mes": "2026-10",
@@ -3991,5 +4029,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:39:34.317Z"
+  "generadoEl": "2026-12-28T22:42:55.819Z"
 }
