@@ -1,17 +1,17 @@
 {
   "resumen": {
-    "totalGeneral": 2544953.57,
-    "totalPagadoFlor": 750284.1999999998,
+    "totalGeneral": 2606423.77,
+    "totalPagadoFlor": 811754.3999999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -481735.0850000001,
+    "saldoNetoFlor": -450999.9850000001,
     "porCategoria": {
-      "Comida": 2230437.6799999997,
+      "Comida": 2291907.88,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
       "Delivery": 332187,
-      "Supermercado": 1110153.98,
+      "Supermercado": 1171624.1800000002,
       "Panificados (Olive)": 56150,
       "Verdulera": 149830,
       "Panadera": 20100,
@@ -154,7 +154,7 @@
         "conMonto": false
       },
       "Gaseosa Secco Pomelo 2.25 L": {
-        "cantidad": 1,
+        "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -202,13 +202,13 @@
         "conMonto": false
       },
       "Pate Bocatti Con Pimienta Verde 90 g": {
-        "cantidad": 2,
+        "cantidad": 3,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
       },
       "Molinos Ala Crackers de arroz 100 g": {
-        "cantidad": 3,
+        "cantidad": 5,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -232,7 +232,7 @@
         "conMonto": false
       },
       "Gaseosa Cunnington Pomelo 2.25 L": {
-        "cantidad": 1,
+        "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -269,6 +269,72 @@
       },
       "Empanadas jamón y queso": {
         "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Mortadela Bocatti Con Pistacchio Feteado 70 g": {
+        "cantidad": 3,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Palta Hass Selección 115 g": {
+        "cantidad": 8,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Aperitivo Amargo Obrero 19° 950 ml": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Cerveza Ortuzar Premium Lager 710 ml": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Gin Merle London Dry 750 ml": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Gaseosa Coca-Cola Zero 1.5 L": {
+        "cantidad": 4,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Queso Adler Fontina 100 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Refresco Coca-Cola Zero 354 ml": {
+        "cantidad": 3,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Salame Bocatti Fuet Picado Fino 130 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Gaseosa Cunnington Tónica 2.25 L": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Papas Fritas Quento Corte Onduladas 92 g": {
+        "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -377,12 +443,6 @@
       },
       "Rúcula 100g": {
         "cantidad": 1,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Gaseosa Coca-Cola Zero 1.5 L": {
-        "cantidad": 3,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -515,12 +575,6 @@
       },
       "Batatas Quento Fritas De Batatas Fritas 75 g": {
         "cantidad": 1,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Palta Hass Selección 115 g": {
-        "cantidad": 6,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -669,12 +723,6 @@
         "conCantidad": true,
         "conMonto": false
       },
-      "Aperitivo Amargo Obrero 19° 950 ml": {
-        "cantidad": 1,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
       "Queso Untable Tonadita Sabor Queso Azul 180 g": {
         "cantidad": 2,
         "monto": 0,
@@ -814,12 +862,6 @@
         "conMonto": false
       },
       "Premezcla Pizza Y Pan Pureza Gourmet Sin Gluten 500 g": {
-        "cantidad": 2,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Mortadela Bocatti Con Pistacchio Feteado 70 g": {
         "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
@@ -1221,7 +1263,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 349531.01
+        "total": 411001.21
       }
     ],
     "gastos": [
@@ -1520,6 +1562,84 @@
         "pctFlor": 50,
         "montoFlor": 13440,
         "montoPablo": 13440
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-21",
+        "hora": "1899-12-30T23:15:48.000Z",
+        "quienPago": "Flor",
+        "monto": 61470.2,
+        "categoria": "Comida",
+        "subcategoria": "Supermercado",
+        "items": [
+          {
+            "producto": "Mortadela Bocatti Con Pistacchio Feteado 70 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Palta Hass Selección 115 g",
+            "cantidad": 2
+          },
+          {
+            "producto": "Aperitivo Amargo Obrero 19° 950 ml",
+            "cantidad": 1
+          },
+          {
+            "producto": "Cerveza Ortuzar Premium Lager 710 ml",
+            "cantidad": 1
+          },
+          {
+            "producto": "Pate Bocatti Con Pimienta Verde 90 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Gaseosa Secco Pomelo 2.25 L",
+            "cantidad": 1
+          },
+          {
+            "producto": "Gin Merle London Dry 750 ml",
+            "cantidad": 1
+          },
+          {
+            "producto": "Gaseosa Coca-Cola Zero 1.5 L",
+            "cantidad": 1
+          },
+          {
+            "producto": "Queso Adler Fontina 100 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Refresco Coca-Cola Zero 354 ml",
+            "cantidad": 3
+          },
+          {
+            "producto": "Salame Bocatti Fuet Picado Fino 130 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Gaseosa Cunnington Pomelo 2.25 L",
+            "cantidad": 1
+          },
+          {
+            "producto": "Gaseosa Cunnington Tónica 2.25 L",
+            "cantidad": 1
+          },
+          {
+            "producto": "Molinos Ala Crackers de arroz 100 g",
+            "cantidad": 2
+          },
+          {
+            "producto": "Papas Fritas Quento Corte Onduladas 92 g",
+            "cantidad": 2
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "PedidosYa Market - Mendoza Las Heras",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 30735.1,
+        "montoPablo": 30735.1
       },
       {
         "mes": "2026-10",
@@ -3499,5 +3619,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:32:45.509Z"
+  "generadoEl": "2026-12-28T22:32:53.253Z"
 }
