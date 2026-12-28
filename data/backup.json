@@ -1,16 +1,16 @@
 {
   "resumen": {
-    "totalGeneral": 2606423.77,
-    "totalPagadoFlor": 811754.3999999999,
+    "totalGeneral": 2623393.77,
+    "totalPagadoFlor": 828724.3999999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -450999.9850000001,
+    "saldoNetoFlor": -442514.9850000001,
     "porCategoria": {
-      "Comida": 2291907.88,
+      "Comida": 2308877.88,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
-      "Delivery": 332187,
+      "Delivery": 349157,
       "Supermercado": 1171624.1800000002,
       "Panificados (Olive)": 56150,
       "Verdulera": 149830,
@@ -335,6 +335,12 @@
       },
       "Papas Fritas Quento Corte Onduladas 92 g": {
         "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "La americana (con papas) - Pan sin gluten, Jr (simple)": {
+        "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -1263,7 +1269,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 411001.21
+        "total": 427971.21
       }
     ],
     "gastos": [
@@ -1640,6 +1646,28 @@
         "pctFlor": 50,
         "montoFlor": 30735.1,
         "montoPablo": 30735.1
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-23",
+        "hora": "1899-12-31T01:46:48.000Z",
+        "quienPago": "Flor",
+        "monto": 16970,
+        "categoria": "Comida",
+        "subcategoria": "Delivery",
+        "items": [
+          {
+            "producto": "La americana (con papas) - Pan sin gluten, Jr (simple)",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Smash Club - Ciudad",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 8485,
+        "montoPablo": 8485
       },
       {
         "mes": "2026-10",
@@ -3619,5 +3647,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:32:53.253Z"
+  "generadoEl": "2026-12-28T22:33:01.458Z"
 }
