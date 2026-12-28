@@ -1,16 +1,16 @@
 {
   "resumen": {
-    "totalGeneral": 2498683.57,
-    "totalPagadoFlor": 704014.2,
+    "totalGeneral": 2518073.57,
+    "totalPagadoFlor": 723404.2,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -504870.08499999973,
+    "saldoNetoFlor": -495175.08499999996,
     "porCategoria": {
-      "Comida": 2184167.6799999997,
+      "Comida": 2203557.6799999997,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
-      "Delivery": 285917,
+      "Delivery": 305307,
       "Supermercado": 1110153.98,
       "Panificados (Olive)": 56150,
       "Verdulera": 149830,
@@ -250,6 +250,12 @@
         "conMonto": false
       },
       "Shoppe Burger Doble + Papas (Pan sin tacc)": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Empanada de jamón y queso (1/2 docena)": {
         "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
@@ -1203,7 +1209,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 303261.01
+        "total": 322651.01
       }
     ],
     "gastos": [
@@ -1454,6 +1460,28 @@
         "pctFlor": 50,
         "montoFlor": 20105,
         "montoPablo": 20105
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-21",
+        "hora": "1899-12-30T18:07:48.000Z",
+        "quienPago": "Flor",
+        "monto": 19390,
+        "categoria": "Comida",
+        "subcategoria": "Delivery",
+        "items": [
+          {
+            "producto": "Empanada de jamón y queso (1/2 docena)",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Pura Tapioca",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 9695,
+        "montoPablo": 9695
       },
       {
         "mes": "2026-10",
@@ -3433,5 +3461,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:32:30.314Z"
+  "generadoEl": "2026-12-28T22:32:38.170Z"
 }
