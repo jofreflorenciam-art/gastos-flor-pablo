@@ -1,16 +1,16 @@
 {
   "resumen": {
-    "totalGeneral": 2809632.97,
-    "totalPagadoFlor": 1014963.5999999999,
+    "totalGeneral": 2838742.97,
+    "totalPagadoFlor": 1044073.5999999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -349395.38500000024,
+    "saldoNetoFlor": -334840.38500000024,
     "porCategoria": {
-      "Comida": 2495117.08,
+      "Comida": 2524227.08,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
-      "Delivery": 414056,
+      "Delivery": 443166,
       "Supermercado": 1271724.38,
       "Panificados (Olive)": 77390,
       "Verdulera": 149830,
@@ -496,6 +496,12 @@
         "conMonto": false
       },
       "Caja palito agua x20 unidades": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Helado 1 kg (Limón, Limón, Limón, Pistacho)": {
         "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
@@ -1407,7 +1413,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 614210.41
+        "total": 643320.41
       }
     ],
     "gastos": [
@@ -2050,6 +2056,28 @@
         "pctFlor": 50,
         "montoFlor": 21855,
         "montoPablo": 21855
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-08",
+        "hora": "",
+        "quienPago": "Flor",
+        "monto": 29110,
+        "categoria": "Comida",
+        "subcategoria": "Delivery",
+        "items": [
+          {
+            "producto": "Helado 1 kg (Limón, Limón, Limón, Pistacho)",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Michel Helados Boedo",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 14555,
+        "montoPablo": 14555
       },
       {
         "mes": "2026-10",
@@ -4029,5 +4057,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:42:55.819Z"
+  "generadoEl": "2026-12-28T22:43:05.326Z"
 }
