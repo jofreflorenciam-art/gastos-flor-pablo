@@ -1,16 +1,16 @@
 {
   "resumen": {
-    "totalGeneral": 2518073.57,
-    "totalPagadoFlor": 723404.2,
+    "totalGeneral": 2544953.57,
+    "totalPagadoFlor": 750284.1999999998,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -495175.08499999996,
+    "saldoNetoFlor": -481735.0850000001,
     "porCategoria": {
-      "Comida": 2203557.6799999997,
+      "Comida": 2230437.6799999997,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
-      "Delivery": 305307,
+      "Delivery": 332187,
       "Supermercado": 1110153.98,
       "Panificados (Olive)": 56150,
       "Verdulera": 149830,
@@ -256,6 +256,18 @@
         "conMonto": false
       },
       "Empanada de jamón y queso (1/2 docena)": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Empanadas de Carne": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Empanadas jamón y queso": {
         "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
@@ -1209,7 +1221,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 322651.01
+        "total": 349531.01
       }
     ],
     "gastos": [
@@ -1482,6 +1494,32 @@
         "pctFlor": 50,
         "montoFlor": 9695,
         "montoPablo": 9695
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-21",
+        "hora": "1899-12-30T18:16:48.000Z",
+        "quienPago": "Flor",
+        "monto": 26880,
+        "categoria": "Comida",
+        "subcategoria": "Delivery",
+        "items": [
+          {
+            "producto": "Empanadas de Carne",
+            "cantidad": 1
+          },
+          {
+            "producto": "Empanadas jamón y queso",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Pizza Club Juan Pringles 2208",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 13440,
+        "montoPablo": 13440
       },
       {
         "mes": "2026-10",
@@ -3461,5 +3499,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:32:38.170Z"
+  "generadoEl": "2026-12-28T22:32:45.509Z"
 }
