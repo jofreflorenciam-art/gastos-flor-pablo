@@ -1,20 +1,20 @@
 {
   "resumen": {
-    "totalGeneral": 2379221.4099999997,
-    "totalPagadoFlor": 584552.0399999999,
+    "totalGeneral": 2400461.4099999997,
+    "totalPagadoFlor": 605792.0399999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -564601.1649999999,
+    "saldoNetoFlor": -553981.1649999999,
     "porCategoria": {
-      "Comida": 2064705.5199999998,
+      "Comida": 2085945.5199999998,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
       "Delivery": 245707,
       "Supermercado": 1052141.8199999998,
+      "Panificados (Olive)": 56150,
       "Verdulera": 149830,
       "Panadera": 20100,
-      "Panificados (Olive)": 34910,
       "Despensa": 13000,
       "Pollera": 34050,
       "Luz": 121809.5,
@@ -145,6 +145,12 @@
         "cantidad": 0,
         "monto": 0,
         "conCantidad": false,
+        "conMonto": false
+      },
+      "Pan lactal": {
+        "cantidad": 6,
+        "monto": 0,
+        "conCantidad": true,
         "conMonto": false
       },
       "Lomito con papas fritas": {
@@ -735,12 +741,6 @@
         "conCantidad": true,
         "conMonto": false
       },
-      "Pan lactal": {
-        "cantidad": 3,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
       "Papas Fritas Lays Clásicas 134 g": {
         "cantidad": 2,
         "monto": 0,
@@ -1131,7 +1131,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 183798.85
+        "total": 205038.85
       }
     ],
     "gastos": [
@@ -1259,6 +1259,28 @@
         "pctFlor": 50,
         "montoFlor": 31728.95,
         "montoPablo": 31728.95
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-10",
+        "hora": "1899-12-30T22:08:48.000Z",
+        "quienPago": "Flor",
+        "monto": 21240,
+        "categoria": "Comida",
+        "subcategoria": "Panificados (Olive)",
+        "items": [
+          {
+            "producto": "Pan lactal",
+            "cantidad": 3
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Olive Gluten Free Ciudad",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 10620,
+        "montoPablo": 10620
       },
       {
         "mes": "2026-10",
@@ -3238,5 +3260,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:32:06.830Z"
+  "generadoEl": "2026-12-28T22:32:14.635Z"
 }
