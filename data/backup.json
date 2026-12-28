@@ -1,17 +1,17 @@
 {
   "resumen": {
-    "totalGeneral": 2725393.8699999996,
-    "totalPagadoFlor": 930724.4999999999,
+    "totalGeneral": 2765922.97,
+    "totalPagadoFlor": 971253.5999999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -391514.93499999994,
+    "saldoNetoFlor": -371250.38500000024,
     "porCategoria": {
-      "Comida": 2410877.98,
+      "Comida": 2451407.08,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
       "Delivery": 370346,
-      "Supermercado": 1231195.28,
+      "Supermercado": 1271724.38,
       "Panificados (Olive)": 77390,
       "Verdulera": 149830,
       "Panadera": 20100,
@@ -202,13 +202,13 @@
         "conMonto": false
       },
       "Pate Bocatti Con Pimienta Verde 90 g": {
-        "cantidad": 3,
+        "cantidad": 4,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
       },
       "Molinos Ala Crackers de arroz 100 g": {
-        "cantidad": 5,
+        "cantidad": 7,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -274,13 +274,13 @@
         "conMonto": false
       },
       "Mortadela Bocatti Con Pistacchio Feteado 70 g": {
-        "cantidad": 3,
+        "cantidad": 4,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
       },
       "Palta Hass Selección 115 g": {
-        "cantidad": 10,
+        "cantidad": 12,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -310,7 +310,7 @@
         "conMonto": false
       },
       "Queso Adler Fontina 100 g": {
-        "cantidad": 1,
+        "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -322,7 +322,7 @@
         "conMonto": false
       },
       "Salame Bocatti Fuet Picado Fino 130 g": {
-        "cantidad": 1,
+        "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -334,7 +334,7 @@
         "conMonto": false
       },
       "Papas Fritas Quento Corte Onduladas 92 g": {
-        "cantidad": 2,
+        "cantidad": 3,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -461,6 +461,30 @@
       },
       "Sin tacc cheese doble + papas (porción papas fritas)": {
         "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Cerveza Ortuzar Premium Lager 473 ml": {
+        "cantidad": 8,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Batatas Quento Fritas De Batatas Fritas 75 g": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Queso Brie Libre De Gluten Formagge 100 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Cerveza Michelob Ultra Sin Gluten 473 ml": {
+        "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -699,12 +723,6 @@
         "conCantidad": true,
         "conMonto": false
       },
-      "Batatas Quento Fritas De Batatas Fritas 75 g": {
-        "cantidad": 1,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
       "Salsa Golf Natura 250 g": {
         "cantidad": 1,
         "monto": 0,
@@ -911,12 +929,6 @@
       },
       "Tomate Cherry 250 g": {
         "cantidad": 2,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Cerveza Ortuzar Premium Lager 473 ml": {
-        "cantidad": 4,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -1383,7 +1395,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 529971.31
+        "total": 570500.41
       }
     ],
     "gastos": [
@@ -1938,6 +1950,68 @@
         "pctFlor": 50,
         "montoFlor": 10594.5,
         "montoPablo": 10594.5
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-27",
+        "hora": "1899-12-30T23:11:48.000Z",
+        "quienPago": "Flor",
+        "monto": 40529.1,
+        "categoria": "Comida",
+        "subcategoria": "Supermercado",
+        "items": [
+          {
+            "producto": "Mortadela Bocatti Con Pistacchio Feteado 70 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Papas Fritas Quento Corte Onduladas 92 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Cerveza Ortuzar Premium Lager 473 ml",
+            "cantidad": 4
+          },
+          {
+            "producto": "Queso Adler Fontina 100 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Molinos Ala Crackers de arroz 100 g",
+            "cantidad": 2
+          },
+          {
+            "producto": "Palta Hass Selección 115 g",
+            "cantidad": 2
+          },
+          {
+            "producto": "Salame Bocatti Fuet Picado Fino 130 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Batatas Quento Fritas De Batatas Fritas 75 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Queso Brie Libre De Gluten Formagge 100 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Cerveza Michelob Ultra Sin Gluten 473 ml",
+            "cantidad": 2
+          },
+          {
+            "producto": "Pate Bocatti Con Pimienta Verde 90 g",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "PedidosYa Market - Mendoza Las Heras",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 20264.55,
+        "montoPablo": 20264.55
       },
       {
         "mes": "2026-10",
@@ -3917,5 +3991,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:33:34.557Z"
+  "generadoEl": "2026-12-28T22:39:34.317Z"
 }
