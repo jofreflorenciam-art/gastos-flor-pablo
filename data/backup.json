@@ -1,17 +1,17 @@
 {
   "resumen": {
-    "totalGeneral": 2400461.4099999997,
-    "totalPagadoFlor": 605792.0399999999,
+    "totalGeneral": 2458473.5699999994,
+    "totalPagadoFlor": 663804.2,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -553981.1649999999,
+    "saldoNetoFlor": -524975.0849999997,
     "porCategoria": {
-      "Comida": 2085945.5199999998,
+      "Comida": 2143957.6799999997,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
       "Delivery": 245707,
-      "Supermercado": 1052141.8199999998,
+      "Supermercado": 1110153.98,
       "Panificados (Olive)": 56150,
       "Verdulera": 149830,
       "Panadera": 20100,
@@ -149,6 +149,96 @@
       },
       "Pan lactal": {
         "cantidad": 6,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Gaseosa Secco Pomelo 2.25 L": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Matambrito De Cerdo Fresco Al Vacío Cabaña (0,66 kg)": {
+        "cantidad": 0,
+        "monto": 0,
+        "conCantidad": false,
+        "conMonto": false
+      },
+      "Pomelo Rojo (0,48 kg)": {
+        "cantidad": 0,
+        "monto": 0,
+        "conCantidad": false,
+        "conMonto": false
+      },
+      "Cebolla Selección (0,5 kg)": {
+        "cantidad": 0,
+        "monto": 0,
+        "conCantidad": false,
+        "conMonto": false
+      },
+      "Crema De Leche Tonadita 200 g": {
+        "cantidad": 3,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Crema De Leche La Paulina 200 ml": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Algabo Talco Antibacterial 100 ml": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Fideos Libre De Gluten Matarazzo Sphagetti 500 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Pate Bocatti Con Pimienta Verde 90 g": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Molinos Ala Crackers de arroz 100 g": {
+        "cantidad": 3,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Queso Rallado Tregar 120 g": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Champignones Porto Blanco 200 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Cerveza 1890 Quilmes 473 ml": {
+        "cantidad": 12,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Gaseosa Cunnington Pomelo 2.25 L": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Pate Bocatti Champignon 90 g": {
+        "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -315,12 +405,6 @@
         "conCantidad": true,
         "conMonto": false
       },
-      "Crema De Leche Tonadita 200 g": {
-        "cantidad": 2,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
       "Yogurt Tregar Natural Sin Azúcar 140 g": {
         "cantidad": 4,
         "monto": 0,
@@ -413,12 +497,6 @@
       },
       "Salsa Golf Natura 250 g": {
         "cantidad": 1,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Cerveza 1890 Quilmes 473 ml": {
-        "cantidad": 8,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -639,12 +717,6 @@
         "conCantidad": true,
         "conMonto": false
       },
-      "Queso Rallado Tregar 120 g": {
-        "cantidad": 1,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
       "Pilas Philco AAA 4 Unidades": {
         "cantidad": 1,
         "monto": 0,
@@ -701,12 +773,6 @@
       },
       "Empanada capresse": {
         "cantidad": 9,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Pate Bocatti Con Pimienta Verde 90 g": {
-        "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -796,12 +862,6 @@
         "conMonto": false
       },
       "Yogur Milkaut Bebible Vainilla 0% Lactosa Sin Lactosa 900 g": {
-        "cantidad": 2,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Molinos Ala Crackers de arroz 100 g": {
         "cantidad": 2,
         "monto": 0,
         "conCantidad": true,
@@ -1131,7 +1191,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 205038.85
+        "total": 263051.01
       }
     ],
     "gastos": [
@@ -1281,6 +1341,81 @@
         "pctFlor": 50,
         "montoFlor": 10620,
         "montoPablo": 10620
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-14",
+        "hora": "1899-12-31T00:20:48.000Z",
+        "quienPago": "Flor",
+        "monto": 58012.16,
+        "categoria": "Comida",
+        "subcategoria": "Supermercado",
+        "items": [
+          {
+            "producto": "Gaseosa Secco Pomelo 2.25 L",
+            "cantidad": 1
+          },
+          {
+            "producto": "Matambrito De Cerdo Fresco Al Vacío Cabaña (0,66 kg)"
+          },
+          {
+            "producto": "Pomelo Rojo (0,48 kg)"
+          },
+          {
+            "producto": "Cebolla Selección (0,5 kg)"
+          },
+          {
+            "producto": "Crema De Leche Tonadita 200 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Crema De Leche La Paulina 200 ml",
+            "cantidad": 1
+          },
+          {
+            "producto": "Algabo Talco Antibacterial 100 ml",
+            "cantidad": 1
+          },
+          {
+            "producto": "Fideos Libre De Gluten Matarazzo Sphagetti 500 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Pate Bocatti Con Pimienta Verde 90 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Molinos Ala Crackers de arroz 100 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Queso Rallado Tregar 120 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Champignones Porto Blanco 200 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Cerveza 1890 Quilmes 473 ml",
+            "cantidad": 4
+          },
+          {
+            "producto": "Gaseosa Cunnington Pomelo 2.25 L",
+            "cantidad": 1
+          },
+          {
+            "producto": "Pate Bocatti Champignon 90 g",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "PedidosYa Market - Mendoza Las Heras",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 29006.08,
+        "montoPablo": 29006.08
       },
       {
         "mes": "2026-10",
@@ -3260,5 +3395,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:32:14.635Z"
+  "generadoEl": "2026-12-28T22:32:22.661Z"
 }
