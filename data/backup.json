@@ -1,16 +1,16 @@
 {
   "resumen": {
-    "totalGeneral": 2458473.5699999994,
-    "totalPagadoFlor": 663804.2,
+    "totalGeneral": 2498683.57,
+    "totalPagadoFlor": 704014.2,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -524975.0849999997,
+    "saldoNetoFlor": -504870.08499999973,
     "porCategoria": {
-      "Comida": 2143957.6799999997,
+      "Comida": 2184167.6799999997,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
-      "Delivery": 245707,
+      "Delivery": 285917,
       "Supermercado": 1110153.98,
       "Panificados (Olive)": 56150,
       "Verdulera": 149830,
@@ -238,6 +238,18 @@
         "conMonto": false
       },
       "Pate Bocatti Champignon 90 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Crispy malbec simple + papas": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Shoppe Burger Doble + Papas (Pan sin tacc)": {
         "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
@@ -1191,7 +1203,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 263051.01
+        "total": 303261.01
       }
     ],
     "gastos": [
@@ -1416,6 +1428,32 @@
         "pctFlor": 50,
         "montoFlor": 29006.08,
         "montoPablo": 29006.08
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-20",
+        "hora": "1899-12-31T00:56:48.000Z",
+        "quienPago": "Flor",
+        "monto": 40210,
+        "categoria": "Comida",
+        "subcategoria": "Delivery",
+        "items": [
+          {
+            "producto": "Crispy malbec simple + papas",
+            "cantidad": 1
+          },
+          {
+            "producto": "Shoppe Burger Doble + Papas (Pan sin tacc)",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Burger Shoppe",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 20105,
+        "montoPablo": 20105
       },
       {
         "mes": "2026-10",
@@ -3395,5 +3433,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:32:22.661Z"
+  "generadoEl": "2026-12-28T22:32:30.314Z"
 }
