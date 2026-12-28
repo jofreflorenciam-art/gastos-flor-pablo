@@ -1,17 +1,17 @@
 {
   "resumen": {
-    "totalGeneral": 2663153.77,
-    "totalPagadoFlor": 868484.3999999999,
+    "totalGeneral": 2704204.8699999996,
+    "totalPagadoFlor": 909535.4999999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -422634.9850000001,
+    "saldoNetoFlor": -402109.43499999994,
     "porCategoria": {
-      "Comida": 2348637.88,
+      "Comida": 2389688.98,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
       "Delivery": 349157,
-      "Supermercado": 1190144.1800000002,
+      "Supermercado": 1231195.28,
       "Panificados (Olive)": 77390,
       "Verdulera": 149830,
       "Panadera": 20100,
@@ -280,7 +280,7 @@
         "conMonto": false
       },
       "Palta Hass Selección 115 g": {
-        "cantidad": 8,
+        "cantidad": 10,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -412,6 +412,48 @@
         "conMonto": false
       },
       "Cebolla x Kg": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Lechuga Capuchina 1 Unidad": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Crema De Leche Tonadita 350 Ml": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Barrita Helada Aguila Pistacho 6 Unidades": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Queso Rallado Ilolay 120 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Levadura Mi Pan Instántanea En Sobre 10 g": {
+        "cantidad": 3,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Turrón de Maní Arcor 80 g": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Tapas Para Empanadas La Salteña Sin Gluten 12 Unidades": {
         "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
@@ -1029,12 +1071,6 @@
         "conCantidad": true,
         "conMonto": false
       },
-      "Barrita Helada Aguila Pistacho 6 Unidades": {
-        "cantidad": 1,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
       "Helado Palito Cool Fruit Sabor Limón 76G Mío Helados": {
         "cantidad": 2,
         "monto": 0,
@@ -1341,7 +1377,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 467731.21
+        "total": 508782.31
       }
     ],
     "gastos": [
@@ -1824,6 +1860,56 @@
         "pctFlor": 50,
         "montoFlor": 9260,
         "montoPablo": 9260
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-24",
+        "hora": "1899-12-31T00:55:48.000Z",
+        "quienPago": "Flor",
+        "monto": 41051.1,
+        "categoria": "Comida",
+        "subcategoria": "Supermercado",
+        "items": [
+          {
+            "producto": "Lechuga Capuchina 1 Unidad",
+            "cantidad": 1
+          },
+          {
+            "producto": "Crema De Leche Tonadita 350 Ml",
+            "cantidad": 2
+          },
+          {
+            "producto": "Barrita Helada Aguila Pistacho 6 Unidades",
+            "cantidad": 1
+          },
+          {
+            "producto": "Queso Rallado Ilolay 120 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Levadura Mi Pan Instántanea En Sobre 10 g",
+            "cantidad": 3
+          },
+          {
+            "producto": "Palta Hass Selección 115 g",
+            "cantidad": 2
+          },
+          {
+            "producto": "Turrón de Maní Arcor 80 g",
+            "cantidad": 1
+          },
+          {
+            "producto": "Tapas Para Empanadas La Salteña Sin Gluten 12 Unidades",
+            "cantidad": 1
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "PedidosYa Market - Mendoza Las Heras",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 20525.55,
+        "montoPablo": 20525.55
       },
       {
         "mes": "2026-10",
@@ -3803,5 +3889,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:33:17.453Z"
+  "generadoEl": "2026-12-28T22:33:27.043Z"
 }
