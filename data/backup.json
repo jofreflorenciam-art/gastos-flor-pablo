@@ -1,18 +1,18 @@
 {
   "resumen": {
-    "totalGeneral": 2623393.77,
-    "totalPagadoFlor": 828724.3999999999,
+    "totalGeneral": 2644633.77,
+    "totalPagadoFlor": 849964.3999999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -442514.9850000001,
+    "saldoNetoFlor": -431894.9850000001,
     "porCategoria": {
-      "Comida": 2308877.88,
+      "Comida": 2330117.88,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
       "Delivery": 349157,
       "Supermercado": 1171624.1800000002,
-      "Panificados (Olive)": 56150,
+      "Panificados (Olive)": 77390,
       "Verdulera": 149830,
       "Panadera": 20100,
       "Despensa": 13000,
@@ -148,7 +148,7 @@
         "conMonto": false
       },
       "Pan lactal": {
-        "cantidad": 6,
+        "cantidad": 9,
         "monto": 0,
         "conCantidad": true,
         "conMonto": false
@@ -1269,7 +1269,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 427971.21
+        "total": 449211.21
       }
     ],
     "gastos": [
@@ -1668,6 +1668,28 @@
         "pctFlor": 50,
         "montoFlor": 8485,
         "montoPablo": 8485
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-24",
+        "hora": "1899-12-31T00:00:48.000Z",
+        "quienPago": "Flor",
+        "monto": 21240,
+        "categoria": "Comida",
+        "subcategoria": "Panificados (Olive)",
+        "items": [
+          {
+            "producto": "Pan lactal",
+            "cantidad": 3
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Olive Gluten Free Ciudad",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 10620,
+        "montoPablo": 10620
       },
       {
         "mes": "2026-10",
@@ -3647,5 +3669,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-12-28T22:33:01.458Z"
+  "generadoEl": "2026-12-28T22:33:08.813Z"
 }
