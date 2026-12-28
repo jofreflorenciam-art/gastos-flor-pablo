@@ -1,17 +1,17 @@
 {
   "resumen": {
-    "totalGeneral": 2315763.5099999993,
-    "totalPagadoFlor": 521094.13999999996,
+    "totalGeneral": 2379221.4099999997,
+    "totalPagadoFlor": 584552.0399999999,
     "totalPagadoPablo": 1794669.37,
-    "saldoNetoFlor": -596330.115,
+    "saldoNetoFlor": -564601.1649999999,
     "porCategoria": {
-      "Comida": 2001247.6199999999,
+      "Comida": 2064705.5199999998,
       "Servicios": 197095.28,
       "Otros": 117420.61
     },
     "porSubcategoria": {
       "Delivery": 245707,
-      "Supermercado": 988683.9199999999,
+      "Supermercado": 1052141.8199999998,
       "Verdulera": 149830,
       "Panadera": 20100,
       "Panificados (Olive)": 34910,
@@ -91,6 +91,60 @@
         "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
+        "conMonto": false
+      },
+      "Limon (1,01 kg)": {
+        "cantidad": 0,
+        "monto": 0,
+        "conCantidad": false,
+        "conMonto": false
+      },
+      "Lechuga Hidropónica Finca El Sauce 1 Unidad": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Gaseosa Schweppes Zero Pomelo Sin Azúcar 1.5 L": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Vermouth Martini Rosso 1 L": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Cebo Mata Cucaracha Raid Max 6 Unidades": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Pure De Papas Estilo Tradicional Nestle Chef 100 g": {
+        "cantidad": 4,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Rollos De Cocina Sussex Clásico (50 Paños) 3 Unidades": {
+        "cantidad": 1,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Papel Higiénico Higienol Plus Doble Hoja (30 Metros) 4 Unidades": {
+        "cantidad": 2,
+        "monto": 0,
+        "conCantidad": true,
+        "conMonto": false
+      },
+      "Papa Cepillada (1 kg)": {
+        "cantidad": 0,
+        "monto": 0,
+        "conCantidad": false,
         "conMonto": false
       },
       "Lomito con papas fritas": {
@@ -394,12 +448,6 @@
         "conMonto": false
       },
       "Jabón Líquido Para Diluir Ariel Platinum Bot 500 ml": {
-        "cantidad": 1,
-        "monto": 0,
-        "conCantidad": true,
-        "conMonto": false
-      },
-      "Papel Higiénico Higienol Plus Doble Hoja (30 Metros) 4 Unidades": {
         "cantidad": 1,
         "monto": 0,
         "conCantidad": true,
@@ -1083,7 +1131,7 @@
       },
       {
         "mes": "2026-11",
-        "total": 120340.95
+        "total": 183798.85
       }
     ],
     "gastos": [
@@ -1159,6 +1207,58 @@
         "pctFlor": 50,
         "montoFlor": 42065.475,
         "montoPablo": 42065.475
+      },
+      {
+        "mes": "2026-11",
+        "fecha": "2026-11-09",
+        "hora": "1899-12-30T16:41:48.000Z",
+        "quienPago": "Flor",
+        "monto": 63457.9,
+        "categoria": "Comida",
+        "subcategoria": "Supermercado",
+        "items": [
+          {
+            "producto": "Limon (1,01 kg)"
+          },
+          {
+            "producto": "Lechuga Hidropónica Finca El Sauce 1 Unidad",
+            "cantidad": 1
+          },
+          {
+            "producto": "Gaseosa Schweppes Zero Pomelo Sin Azúcar 1.5 L",
+            "cantidad": 1
+          },
+          {
+            "producto": "Vermouth Martini Rosso 1 L",
+            "cantidad": 1
+          },
+          {
+            "producto": "Cebo Mata Cucaracha Raid Max 6 Unidades",
+            "cantidad": 2
+          },
+          {
+            "producto": "Pure De Papas Estilo Tradicional Nestle Chef 100 g",
+            "cantidad": 4
+          },
+          {
+            "producto": "Rollos De Cocina Sussex Clásico (50 Paños) 3 Unidades",
+            "cantidad": 1
+          },
+          {
+            "producto": "Papel Higiénico Higienol Plus Doble Hoja (30 Metros) 4 Unidades",
+            "cantidad": 1
+          },
+          {
+            "producto": "Papa Cepillada (1 kg)"
+          }
+        ],
+        "medioPago": "Tarjeta",
+        "banco": "",
+        "descripcion": "Vea Express Mendoza",
+        "comprobante": "",
+        "pctFlor": 50,
+        "montoFlor": 31728.95,
+        "montoPablo": 31728.95
       },
       {
         "mes": "2026-10",
@@ -3138,5 +3238,5 @@
       "Internet"
     ]
   },
-  "generadoEl": "2026-11-10T04:22:43.094Z"
+  "generadoEl": "2026-12-28T22:32:06.830Z"
 }
